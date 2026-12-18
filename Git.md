@@ -37,7 +37,9 @@ git clone /path/to/repository
 git config --global user.email "email"
 git config --global user.name "name"
 git remote add origin <host-or-remoteURL, incl port and path>
-# If you got it wrong
+
+# If you got it wrong. First see check, then change
+git remote -v
 git remote rm <name-of-the-repository, ex origin>
 ```
 
