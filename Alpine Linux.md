@@ -208,7 +208,7 @@ apk add bash curl git libstdc++ procps-ng
 # Su or su or doas
 sudo nano /etc/network/interfaces
 
-# restart/reload network services
+# restart/reload networking services
 sudo rc-service networking restart
 
 
